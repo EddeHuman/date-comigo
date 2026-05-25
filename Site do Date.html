@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Date Comigo ❤️</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  </head>
+  <body>
+    <!-- Tela 1 -->
+    <section id="question-screen" class="screen">
+      <div class="card">
+        <h1>Aloo jovem dinâmica 🙂, tá afim de sair?</h1>
+
+        <div class="buttons">
+          <button id="yesBtn" class="yes-btn">Sim ❤️</button>
+          <button id="noBtn" class="no-btn">Não 😭</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tela 2 -->
+    <section id="booking-screen" class="screen hidden">
+      <div class="card">
+        <h2>Marcar o nosso date 🖤</h2>
+
+        <form id="bookingForm">
+          <label>Escolhe uma data</label>
+          <input type="date" id="date" required />
+
+          <label>Escolhe um horário</label>
+          <input type="time" id="time" required />
+
+          <button type="submit">Marcar compromisso 💌</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Tela 3 -->
+    <section id="success-screen" class="screen hidden">
+      <div class="card">
+        <h1>🖤 Date marcado com sucesso! 🖤</h1>
+        <p>Prepare-se, um Noodles com feijão está a caminho 😅😅</p>
+      </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
